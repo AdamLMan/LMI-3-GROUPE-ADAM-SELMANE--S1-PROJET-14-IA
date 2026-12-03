@@ -50,7 +50,9 @@ Les données sont générées aléatoirement (graine `42`, donc reproductibles) 
 - **Reproductibilité** : changer la graine `default_rng(42)` pour générer un autre jeu de données.
 - **Variables utilisées** : adapter la liste `num` ou retirer l'encodage de `service` pour un clustering uniquement basé sur les compétences.
 
-
+# Répartition des taches 
+UN SEUL MEMBRE : 
+Adam Selmane 
 
 <img width="1914" height="1080" alt="RESULTATS" src="https://github.com/user-attachments/assets/5e9246dd-fae1-49c9-bbf2-df4ce6db6372" />
 
