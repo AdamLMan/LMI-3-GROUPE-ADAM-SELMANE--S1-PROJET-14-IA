@@ -50,9 +50,4 @@ Les données sont générées aléatoirement (graine `42`, donc reproductibles) 
 - **Reproductibilité** : changer la graine `default_rng(42)` pour générer un autre jeu de données.
 - **Variables utilisées** : adapter la liste `num` ou retirer l'encodage de `service` pour un clustering uniquement basé sur les compétences.
 
-## Pistes d'amélioration
 
-- Visualiser les clusters en 2D avec l'ACP (`PCA` est déjà importé dans le script mais pas encore utilisé).
-- Tracer les courbes d'inertie et de silhouette avec `matplotlib`.
-- Comparer avec d'autres algorithmes (clustering hiérarchique, GMM, DBSCAN).
-- Mesurer la stabilité des clusters selon la graine aléatoire.
