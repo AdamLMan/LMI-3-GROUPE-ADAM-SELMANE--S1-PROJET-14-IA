@@ -33,7 +33,7 @@ for k in range(2,9):
     km = KMeans(k, n_init=20, random_state=42).fit(Xs)
     s = silhouette_score(Xs, km.labels_); res.append((k,s))
     print(k, round(km.inertia_,1), round(s,3))
-kbest = 5
+kbest = 10
 km = KMeans(kbest, n_init=20, random_state=42).fit(Xs)
 df["cluster"]=km.labels_
 
