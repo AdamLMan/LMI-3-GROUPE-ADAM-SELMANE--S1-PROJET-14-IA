@@ -19,7 +19,7 @@ comm  = np.select([latent==0,latent==1,latent==2,latent==3],[sk(5),sk(7),sk(6),s
 lead  = np.select([latent==0,latent==1,latent==2,latent==3],[sk(3),sk(8),sk(7),sk(4)])
 df = pd.DataFrame(dict(id=range(1,n+1), service=dep, anciennete=anc, formation=form.astype(int),
                        competence_technique=tech, communication=comm, leadership=lead))
-df.to_csv("/mnt/user-data/outputs/employes_fictifs.csv", index=False)
+df.to_csv("employes_fictifs.csv", index=False)
 
 # --- Prétraitement ---
 num = ["anciennete","formation","competence_technique","communication","leadership"]
@@ -40,4 +40,4 @@ df["cluster"]=km.labels_
 print("\nTaille:\n", df.cluster.value_counts().sort_index())
 print("\nMoyennes:\n", df.groupby("cluster")[num].mean().round(2))
 print("\nServices (%):\n", (pd.crosstab(df.cluster, df.service, normalize="index")*100).round(0))
-df.to_csv("/mnt/user-data/outputs/employes_clusters.csv", index=False)
+df.to_csv("employes_clusters.csv", index=False)
